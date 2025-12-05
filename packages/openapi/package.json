@@ -1,0 +1,36 @@
+{
+  "name": "openapi",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "./dist/models/index.js",
+  "types": "./dist/models/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/models/index.js",
+      "types": "./dist/models/index.d.ts"
+    },
+    "./models": {
+      "import": "./dist/models/index.js",
+      "types": "./dist/models/index.d.ts"
+    },
+    "./items": {
+      "import": "./dist/items/items.js",
+      "types": "./dist/items/items.d.ts"
+    },
+    "./health": {
+      "import": "./dist/health/health.js",
+      "types": "./dist/health/health.d.ts"
+    }
+  },
+  "scripts": {
+    "generate": "orval",
+    "build": "tsc"
+  },
+  "devDependencies": {
+    "orval": "^6.31.0",
+    "typescript": "^5.6.0"
+  },
+  "dependencies": {
+    "zod": "^3.23.0"
+  }
+}

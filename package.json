@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev:backend": "yarn workspace backend dev",
+    "build:backend": "yarn workspace backend build",
+    "generate:api": "yarn workspace openapi generate"
+  }
+}
